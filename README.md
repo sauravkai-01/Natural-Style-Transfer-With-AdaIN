@@ -1,1 +1,1 @@
-# Natural-Style-Transfer-With-AdaIN
+# ai-nst-project
